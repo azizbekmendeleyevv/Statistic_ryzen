@@ -1,3 +1,4 @@
+process.env.TZ = 'Asia/Tashkent';
 const { Telegraf } = require('telegraf');
 const { DatabaseSync } = require('node:sqlite');
 const path = require('path');
