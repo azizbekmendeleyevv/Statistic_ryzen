@@ -2,7 +2,7 @@ process.env.TZ = 'Asia/Tashkent';
 const { Telegraf } = require('telegraf');
 const { DatabaseSync } = require('node:sqlite');
 const path = require('path');
-const cfg = require('./config.json');
+const cfg = { token: process.env.BOT_TOKEN };
 
 const bot = new Telegraf(cfg.token);
 const db = new DatabaseSync(path.join(__dirname, 'bot.db'));
